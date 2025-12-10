@@ -1,0 +1,520 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: auto;
+    font-family: sans-serif;
+    overflow-x: hidden;
+    /* background-color: rgb(243, 235, 235); */
+}
+
+.navbar {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: rgb(12, 11, 11);
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+
+
+}
+
+.navbar-img {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+
+
+}
+
+.navbar-img img {
+    width: 50px;
+    background-color: aliceblue;
+
+}
+
+.navbar-text:hover {
+    color: green;
+}
+
+ul li a:hover {
+    color: green;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    /* justify-content: space-around; */
+    gap: 20px;
+
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+
+.hero-section {
+    width: 100%;
+    height: auto;
+    padding: 60px 40px;
+    background-color: black;
+
+
+
+}
+.hero-section-section p{
+    color: antiquewhite;
+    font-size: 20px;
+}
+
+.hero-section h1 {
+    font-size: 60px;
+    text-align: left;
+    color: white;
+}
+
+.hero-section-section {
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 28px;
+
+}
+
+.hero-section-section button {
+    font-size: 20px;
+    padding: 12px 30px;
+    border-radius: 15px;
+
+
+}
+
+.hero-section-section button:hover {
+    background-color: rgb(165, 69, 136);
+    color: white;
+}
+
+.hero-section-section-img {
+    padding: 20px;
+
+
+}
+
+.hero-section-section-img img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* <!-- about-section-start --> */
+.about-section {
+    width: 100%;
+    height: auto;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 60px 40px;
+}
+
+.about-section-img {
+    width: 50%;
+}
+
+.about-section-img img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.about-section-text h1 {
+    font-size: 60px;
+    padding: 20px;
+}
+
+.about-section-text {
+    width: 50%;
+    padding: 20px;
+    text-align: justify;
+    font-size: 18px;
+}
+
+/* <!-- about-section-end --> */
+
+
+.card-section {
+    width: 100%;
+    height: auto;
+    background-color: rgb(5, 5, 5);
+    padding: 80px 30px;
+}
+.card-section h1{
+    color: white;
+    text-align: center;
+    font-size:55px ;
+    padding: 20px;
+}
+
+.cards-cards {
+    width: 100%;
+    height: auto;
+    background-color: rgb(23, 23, 24);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap:wrap ;
+    padding: 50px;
+    gap: 20px;
+    
+}
+.project-section-section .cards img{
+    width:50px ;
+}
+.cards {
+    width: 30%;
+    height: auto;
+    border-radius: 15px;
+    background-color: azure;
+
+
+
+}
+.cards-pic{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.cards-pic img{
+    width:70px ;
+}
+/* .card-section .cards img{
+    width:20px ;
+} */
+
+
+
+
+.keybord{
+    width: 100%;
+    height: auto;
+    background-color:rgb(19, 18, 18) ;
+    padding: 60px 0px;
+    
+}
+
+.keybord-section h1{
+    font-size: 60px;}
+
+
+.keybord-section{
+    width: 100%;
+    background-color: rgb(248, 252, 252);
+    border-radius: 15px;
+    padding:20px 15px ;
+    /* margin:5px ; */
+}
+.keybord-section .p{
+    display: flex;
+    align-items:center ;
+    font-size: 16px;
+    padding: 24px;
+justify-content: space-evenly;
+/* text-align: justify; */
+    
+
+}
+    hr {
+    border: none;
+    height: 8px;   /* line ko mota karega */
+    background-color: black; /* line ka color */
+}
+
+
+button{
+    padding: 20px 30px;
+    border-radius: 15px;
+    background-color: black;
+    font-size: 25px;
+    color: white;
+    margin:25px 0;
+    border: none;
+}
+button:hover{
+    background-color: darkcyan;
+}
+
+
+
+/* .computer-section-start */
+.computer-section{
+     width: 100%;
+    height: auto;
+    padding: 60px;
+    background-color: rgb(99, 47, 47);
+}
+.computer-section-section{
+    width: 100%;
+    height: auto;
+    background-color: aquamarine;
+
+}
+.card3{
+    display: flex;
+    align-items: center:
+    justify-content:space-around ;
+}
+/* .computer-section-end */
+
+
+
+.book{
+    width: 100%;
+    height: auto;
+    background-color:rgb(197, 187, 187);
+    text-align: center;
+    padding: 60px;
+}
+.book h1{
+    font-size:55px ;
+    padding: 20px;
+}
+input{
+    border: none;
+    padding:12px 40px ;
+    border-radius: 12px;
+    font-size: 19px;
+    
+}
+
+/* .project-se20pxction-cards */
+.project-section {
+    width: 100%;
+    height: auto;
+    padding: 60px;
+    background-color:white;
+
+
+}
+.project-section h1{
+font-size:58px ;
+text-align: center;
+padding:20px ;
+}
+
+.project-section-section {
+    width: 100%;
+    
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+
+
+}
+
+.cards {
+    width: 30%;
+    height: auto;
+    font-size: 20px;
+    text-align: center;
+    padding: 30px 20px;
+background-color: white;
+
+}
+/* .cards-1{display: flex;
+    line-height: 30px;
+    background-color: white;
+    align-items: center;
+    justify-content:space-between;
+    padding:33px 30px;
+    border-radius: 15px;
+    font-size: 20px; */
+
+.project-section-section .cards img{
+    width:30px  ;
+}
+/* .cards-1 img{
+    width: 80px;
+}
+.card img {
+    width: 50px;
+} */
+
+
+@media (max-width:1400px){
+body{
+background-color: blue;
+}
+.hero-section-section p{
+    color: white;
+    font-size: 27px;
+}
+
+
+}
+
+@media (max-width:1200px ){
+body{
+    background-color: aqua;
+}
+
+}
+@media (max-width:992px ){
+body{
+    background-color: rgb(255, 255, 0);
+}
+.cards-cards .cards{
+    width: 45%;
+}
+/* .cards{ */
+    /* flex-direction: column; */
+    /* display: block; */
+.p .keybord-section-section{
+    justify-content: space-between;
+    font-size: 12px;
+}
+.about-section p{
+    font-size:16px ;
+}
+}
+
+
+@media (max-width:768px ){
+body{
+    background-color: rgb(30, 206, 30);
+}
+.navbar{
+    font-size: 15px;
+}
+.hero-section h1{
+    font-size:50px ;
+}
+.about-section{
+    /* flex-direction:column ; */
+    display: block;
+    text-align:center ;
+}
+.about-section-text h1{
+    font-size:40px ;
+}
+.card-section .cards{
+    font-size: 15px;
+}
+.project-section .cards {
+    width: 45%;
+}
+}
+@media (max-width:568px ){
+body{
+    background-color: rgb(151, 36, 141);
+}
+.navbar{
+    font-size: 10px;
+}
+.hero-section-section{
+    display: block;
+}
+.hero-section-section div button{
+    /* display: block; */
+    font-size: 15px;
+}
+.keybord-section-section{
+    font-size: 10px;
+    
+}
+.about-section {
+    display: block;
+    /* flex-direction: column; */
+}
+.cards-cards .cards{
+    width: 100%;
+}
+.about-section div{
+    width: 100%;
+
+}.cards{
+    flex-direction: column;
+
+}
+.project-section-section .cards{
+    width: 100%;
+    margin: 20px;
+    background-color: rgb(219, 214, 210);
+}
+.project-section h1{
+    font-size:45px ;
+    padding: 20px;
+}
+
+}
+@media (max-width:360px ){
+    body{
+        background-color: rgb(5, 87, 150);
+        
+    }
+.navbar{
+    font-size: 6px;
+    background-color: rgb(14, 2, 54);
+    justify-content: space-between;
+
+
+}
+.navbar img{
+    width: 20px;
+}
+.hero-section-section p{
+    font-size: 15px;
+}
+.hero-section h1{
+    font-size:20px ;
+padding: 6px;
+
+}
+.about-section h1{
+    font-size: 25px;
+
+}
+.about-section .about-section-text{
+    font-size:15px ;
+}
+.keybord-section h1{
+    font-size: 20px;
+}
+.keybord-section .p-btn  button{
+    
+}
+.card-section h1{
+    font-size: 37px;
+}
+.cards{
+    /* width:100% ; sir */
+}
+
+.project-section h1{
+    font-size: 22px;
+}
+.card-section .cards{
+    font-size: 12px;
+}
+.cards-pic img{
+    width: 40px;
+}
+
+}
